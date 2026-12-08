@@ -35,7 +35,7 @@
     "timeDay": 350,
     "timeWeek": 449,
     "timeMonth": 470,
-    "timeYear": 1390,
+    "timeYear": 1392,
     "dailyMinutesDown": {
       "2025-12-09": 48,
       "2025-12-15": 72,
@@ -81,9 +81,8 @@
     "timeDay": 653,
     "timeWeek": 417,
     "timeMonth": 387,
-    "timeYear": 374,
+    "timeYear": 376,
     "dailyMinutesDown": {
-      "2025-12-08": 36,
       "2025-12-10": 21,
       "2025-12-11": 17,
       "2025-12-13": 40,
@@ -169,7 +168,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/rocketlabcorp.com.ico",
     "slug": "rocket-lab",
     "status": "up",
-    "uptime": "66.25%",
+    "uptime": "66.33%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -178,7 +177,7 @@
     "timeDay": 110,
     "timeWeek": 93,
     "timeMonth": 105,
-    "timeYear": 148,
+    "timeYear": 149,
     "dailyMinutesDown": {
       "2026-06-24": 595,
       "2026-06-23": 1440,
@@ -318,7 +317,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.blueorigin.com.ico",
     "slug": "blue-origin",
     "status": "up",
-    "uptime": "92.88%",
+    "uptime": "92.89%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -376,7 +375,7 @@
     "timeDay": 826,
     "timeWeek": 364,
     "timeMonth": 494,
-    "timeYear": 423,
+    "timeYear": 424,
     "dailyMinutesDown": {}
   },
   {
@@ -394,7 +393,7 @@
     "timeDay": 243,
     "timeWeek": 155,
     "timeMonth": 159,
-    "timeYear": 292,
+    "timeYear": 293,
     "dailyMinutesDown": {
       "2026-01-19": 47,
       "2026-01-22": 19,
@@ -495,7 +494,7 @@
     "timeDay": 1286,
     "timeWeek": 898,
     "timeMonth": 673,
-    "timeYear": 653,
+    "timeYear": 654,
     "dailyMinutesDown": {
       "2026-06-18": 67,
       "2026-06-20": 62,
@@ -575,7 +574,7 @@
     "timeDay": 1096,
     "timeWeek": 912,
     "timeMonth": 864,
-    "timeYear": 920,
+    "timeYear": 919,
     "dailyMinutesDown": {
       "2025-12-18": 44,
       "2026-01-12": 18,
@@ -629,13 +628,13 @@
     "uptime": "97.82%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "94.74%",
-    "uptimeMonth": "93.42%",
+    "uptimeMonth": "94.29%",
     "uptimeYear": "97.73%",
     "time": 761,
     "timeDay": 72,
     "timeWeek": 2709,
-    "timeMonth": 1345,
-    "timeYear": 770,
+    "timeMonth": 1376,
+    "timeYear": 771,
     "dailyMinutesDown": {
       "2026-04-22": 69,
       "2026-04-25": 54,
@@ -745,7 +744,7 @@
     "timeDay": 540,
     "timeWeek": 418,
     "timeMonth": 434,
-    "timeYear": 489,
+    "timeYear": 490,
     "dailyMinutesDown": {
       "2026-03-03": 153,
       "2026-04-01": 20,
@@ -762,16 +761,15 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.36%",
+    "uptimeYear": "99.37%",
     "time": 254,
     "timeDay": 558,
     "timeWeek": 249,
     "timeMonth": 229,
-    "timeYear": 251,
+    "timeYear": 252,
     "dailyMinutesDown": {
       "2025-12-10": 408,
       "2025-12-09": 1440,
-      "2025-12-08": 1326,
       "2026-02-03": 58,
       "2026-02-04": 17,
       "2026-02-07": 29,
@@ -794,7 +792,7 @@
     "timeDay": 109,
     "timeWeek": 108,
     "timeMonth": 130,
-    "timeYear": 166,
+    "timeYear": 167,
     "dailyMinutesDown": {
       "2026-07-25": 54,
       "2026-07-26": 217
@@ -805,16 +803,16 @@
     "url": "https://www.nasaspaceflight.com/",
     "icon": "https://icons.duckduckgo.com/ip3/www.nasaspaceflight.com.ico",
     "slug": "nasa-spaceflight",
-    "status": "up",
+    "status": "down",
     "uptime": "98.63%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "62.73%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "70.71%",
     "uptimeMonth": "82.89%",
     "uptimeYear": "98.57%",
-    "time": 140,
-    "timeDay": 132,
+    "time": 139,
+    "timeDay": 80,
     "timeWeek": 102,
-    "timeMonth": 104,
+    "timeMonth": 102,
     "timeYear": 136,
     "dailyMinutesDown": {
       "2026-11-14": 620,
@@ -832,7 +830,8 @@
       "2026-12-02": 365,
       "2026-12-04": 558,
       "2026-12-05": 567,
-      "2026-12-06": 214
+      "2026-12-06": 214,
+      "2026-12-08": 1
     }
   },
   {
@@ -920,7 +919,7 @@
     "timeDay": 220,
     "timeWeek": 625,
     "timeMonth": 1102,
-    "timeYear": 1552,
+    "timeYear": 1554,
     "dailyMinutesDown": {}
   },
   {
@@ -928,14 +927,14 @@
     "url": "https://sorae.info/",
     "icon": "https://icons.duckduckgo.com/ip3/sorae.info.ico",
     "slug": "sorae",
-    "status": "down",
-    "uptime": "71.18%",
-    "uptimeDay": "0.00%",
-    "uptimeWeek": "37.28%",
+    "status": "up",
+    "uptime": "71.02%",
+    "uptimeDay": "0.09%",
+    "uptimeWeek": "29.30%",
     "uptimeMonth": "16.95%",
-    "uptimeYear": "69.99%",
+    "uptimeYear": "69.76%",
     "time": 207,
-    "timeDay": 45,
+    "timeDay": 75,
     "timeWeek": 81,
     "timeMonth": 76,
     "timeYear": 182,
@@ -1057,7 +1056,8 @@
       "2026-12-03": 251,
       "2026-12-05": 873,
       "2026-12-04": 882,
-      "2026-12-07": 316,
+      "2026-12-08": 110,
+      "2026-12-07": 1440,
       "2026-12-06": 1225
     }
   },
@@ -1076,7 +1076,7 @@
     "timeDay": 431,
     "timeWeek": 438,
     "timeMonth": 425,
-    "timeYear": 498,
+    "timeYear": 499,
     "dailyMinutesDown": {
       "2026-02-06": 31
     }
@@ -1096,7 +1096,7 @@
     "timeDay": 1410,
     "timeWeek": 1550,
     "timeMonth": 1638,
-    "timeYear": 1391,
+    "timeYear": 1395,
     "dailyMinutesDown": {
       "2026-02-13": 34,
       "2026-05-15": 363,
@@ -1118,7 +1118,7 @@
     "timeDay": 350,
     "timeWeek": 591,
     "timeMonth": 670,
-    "timeYear": 729,
+    "timeYear": 730,
     "dailyMinutesDown": {
       "2026-03-17": 50,
       "2026-03-24": 338,
@@ -1172,7 +1172,7 @@
     "timeDay": 135,
     "timeWeek": 129,
     "timeMonth": 176,
-    "timeYear": 396,
+    "timeYear": 397,
     "dailyMinutesDown": {
       "2025-12-28": 25,
       "2026-01-16": 31,
@@ -1194,7 +1194,7 @@
     "timeDay": 208,
     "timeWeek": 205,
     "timeMonth": 237,
-    "timeYear": 345,
+    "timeYear": 344,
     "dailyMinutesDown": {
       "2026-03-29": 732
     }
@@ -1214,7 +1214,7 @@
     "timeDay": 754,
     "timeWeek": 1422,
     "timeMonth": 1635,
-    "timeYear": 1705,
+    "timeYear": 1707,
     "dailyMinutesDown": {
       "2026-03-13": 16
     }
@@ -1295,7 +1295,7 @@
     "timeDay": 1908,
     "timeWeek": 2614,
     "timeMonth": 2661,
-    "timeYear": 2717,
+    "timeYear": 2715,
     "dailyMinutesDown": {
       "2026-07-30": 350,
       "2026-07-31": 142,
@@ -1355,7 +1355,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.chatgpt.com.ico",
     "slug": "chat-gpt",
     "status": "up",
-    "uptime": "99.77%",
+    "uptime": "99.78%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -1387,7 +1387,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/gemini.google.com.ico",
     "slug": "gemini",
     "status": "up",
-    "uptime": "99.55%",
+    "uptime": "99.56%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
