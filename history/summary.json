@@ -625,17 +625,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/celestrak.org.ico",
     "slug": "celes-trak",
     "status": "up",
-    "uptime": "97.85%",
-    "uptimeDay": "99.35%",
-    "uptimeWeek": "94.65%",
-    "uptimeMonth": "94.87%",
-    "uptimeYear": "97.74%",
+    "uptime": "97.84%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "94.74%",
+    "uptimeMonth": "94.89%",
+    "uptimeYear": "97.73%",
     "time": 759,
     "timeDay": 405,
     "timeWeek": 289,
     "timeMonth": 1351,
     "timeYear": 763,
     "dailyMinutesDown": {
+      "2026-04-22": 69,
       "2026-04-25": 54,
       "2026-04-26": 19,
       "2026-04-29": 62,
@@ -725,8 +726,7 @@
       "2026-11-22": 628,
       "2026-11-29": 201,
       "2026-11-28": 1,
-      "2026-12-05": 530,
-      "2026-12-10": 9
+      "2026-12-05": 530
     }
   },
   {
@@ -803,9 +803,9 @@
     "slug": "nasa-spaceflight",
     "status": "up",
     "uptime": "98.49%",
-    "uptimeDay": "99.36%",
-    "uptimeWeek": "72.96%",
-    "uptimeMonth": "80.92%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "73.63%",
+    "uptimeMonth": "80.94%",
     "uptimeYear": "98.41%",
     "time": 138,
     "timeDay": 55,
@@ -830,8 +830,7 @@
       "2026-12-05": 567,
       "2026-12-06": 214,
       "2026-12-08": 381,
-      "2026-12-09": 476,
-      "2026-12-10": 9
+      "2026-12-09": 476
     }
   },
   {
@@ -928,11 +927,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/sorae.info.ico",
     "slug": "sorae",
     "status": "down",
-    "uptime": "70.73%",
+    "uptime": "70.72%",
     "uptimeDay": "0.66%",
-    "uptimeWeek": "26.64%",
+    "uptimeWeek": "26.06%",
     "uptimeMonth": "18.83%",
-    "uptimeYear": "69.26%",
+    "uptimeYear": "69.25%",
     "time": 205,
     "timeDay": 71,
     "timeWeek": 82,
@@ -1059,7 +1058,7 @@
       "2026-12-08": 1059,
       "2026-12-07": 1440,
       "2026-12-06": 1225,
-      "2026-12-10": 659,
+      "2026-12-10": 717,
       "2026-12-09": 1005
     }
   },
