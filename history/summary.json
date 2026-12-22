@@ -313,7 +313,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "95.11%",
+    "uptimeYear": "95.12%",
     "time": 148,
     "timeDay": 84,
     "timeWeek": 114,
@@ -608,7 +608,7 @@
     "uptime": "97.90%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.02%",
+    "uptimeMonth": "97.19%",
     "uptimeYear": "97.73%",
     "time": 820,
     "timeDay": 70,
@@ -782,11 +782,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.nasaspaceflight.com.ico",
     "slug": "nasa-spaceflight",
     "status": "down",
-    "uptime": "98.05%",
+    "uptime": "98.04%",
     "uptimeDay": "63.89%",
     "uptimeWeek": "77.53%",
-    "uptimeMonth": "79.79%",
-    "uptimeYear": "97.89%",
+    "uptimeMonth": "79.62%",
+    "uptimeYear": "97.88%",
     "time": 136,
     "timeDay": 86,
     "timeWeek": 78,
@@ -817,7 +817,7 @@
       "2026-12-19": 188,
       "2026-12-21": 736,
       "2026-12-20": 0,
-      "2026-12-22": 6
+      "2026-12-22": 79
     }
   },
   {
@@ -916,7 +916,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "14.84%",
-    "uptimeYear": "66.06%",
+    "uptimeYear": "66.04%",
     "time": 201,
     "timeDay": 39,
     "timeWeek": 56,
@@ -1045,7 +1045,7 @@
       "2026-12-06": 1225,
       "2026-12-10": 1430,
       "2026-12-09": 1005,
-      "2026-12-22": 222,
+      "2026-12-22": 294,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -1141,11 +1141,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.russianspaceweb.com.ico",
     "slug": "russian-space-web",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.98%",
+    "uptimeDay": "94.87%",
+    "uptimeWeek": "99.27%",
+    "uptimeMonth": "99.83%",
+    "uptimeYear": "99.98%",
     "time": 566,
     "timeDay": 0,
     "timeWeek": 2864,
@@ -1153,7 +1153,7 @@
     "timeYear": 588,
     "dailyMinutesDown": {
       "2026-02-16": 24,
-      "2026-12-22": 2
+      "2026-12-22": 74
     }
   },
   {
