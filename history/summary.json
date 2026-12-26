@@ -35,7 +35,7 @@
     "timeDay": 545,
     "timeWeek": 420,
     "timeMonth": 480,
-    "timeYear": 1412,
+    "timeYear": 1414,
     "dailyMinutesDown": {
       "2025-12-29": 227,
       "2025-12-30": 26,
@@ -160,7 +160,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/rocketlabcorp.com.ico",
     "slug": "rocket-lab",
     "status": "up",
-    "uptime": "67.91%",
+    "uptime": "67.92%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -313,7 +313,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "96.39%",
+    "uptimeYear": "96.43%",
     "time": 148,
     "timeDay": 134,
     "timeWeek": 107,
@@ -351,7 +351,7 @@
     "timeDay": 1397,
     "timeWeek": 2166,
     "timeMonth": 853,
-    "timeYear": 458,
+    "timeYear": 459,
     "dailyMinutesDown": {}
   },
   {
@@ -359,17 +359,17 @@
     "url": "https://www.nasa.gov/",
     "icon": "https://icons.duckduckgo.com/ip3/www.nasa.gov.ico",
     "slug": "nasa",
-    "status": "up",
+    "status": "down",
     "uptime": "99.77%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.49%",
     "uptimeYear": "99.75%",
-    "time": 284,
-    "timeDay": 150,
-    "timeWeek": 95,
-    "timeMonth": 122,
-    "timeYear": 249,
+    "time": 283,
+    "timeDay": 89,
+    "timeWeek": 87,
+    "timeMonth": 119,
+    "timeYear": 247,
     "dailyMinutesDown": {
       "2026-01-19": 47,
       "2026-01-22": 19,
@@ -384,7 +384,8 @@
       "2026-09-15": 220,
       "2026-09-17": 226,
       "2026-10-13": 273,
-      "2026-12-17": 221
+      "2026-12-17": 221,
+      "2026-12-26": 1
     }
   },
   {
@@ -402,7 +403,7 @@
     "timeDay": 764,
     "timeWeek": 367,
     "timeMonth": 455,
-    "timeYear": 676,
+    "timeYear": 677,
     "dailyMinutesDown": {
       "2026-01-01": 25,
       "2026-01-12": 16,
@@ -609,7 +610,7 @@
     "timeDay": 285,
     "timeWeek": 264,
     "timeMonth": 2393,
-    "timeYear": 823,
+    "timeYear": 824,
     "dailyMinutesDown": {
       "2026-04-25": 54,
       "2026-04-26": 19,
@@ -719,7 +720,7 @@
     "timeDay": 582,
     "timeWeek": 719,
     "timeMonth": 658,
-    "timeYear": 512,
+    "timeYear": 513,
     "dailyMinutesDown": {
       "2026-03-03": 153,
       "2026-04-01": 20,
@@ -779,7 +780,7 @@
     "status": "up",
     "uptime": "97.72%",
     "uptimeDay": "83.56%",
-    "uptimeWeek": "70.67%",
+    "uptimeWeek": "72.36%",
     "uptimeMonth": "78.12%",
     "uptimeYear": "97.50%",
     "time": 134,
@@ -883,7 +884,7 @@
     "timeDay": 206,
     "timeWeek": 121,
     "timeMonth": 130,
-    "timeYear": 215,
+    "timeYear": 216,
     "dailyMinutesDown": {}
   },
   {
@@ -901,7 +902,7 @@
     "timeDay": 2757,
     "timeWeek": 1191,
     "timeMonth": 845,
-    "timeYear": 1497,
+    "timeYear": 1500,
     "dailyMinutesDown": {}
   },
   {
@@ -910,11 +911,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/sorae.info.ico",
     "slug": "sorae",
     "status": "down",
-    "uptime": "67.83%",
+    "uptime": "67.80%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "11.84%",
-    "uptimeYear": "64.77%",
+    "uptimeYear": "64.73%",
     "time": 199,
     "timeDay": 46,
     "timeWeek": 43,
@@ -1043,7 +1044,7 @@
       "2026-12-06": 1225,
       "2026-12-10": 1430,
       "2026-12-09": 1005,
-      "2026-12-26": 1206,
+      "2026-12-26": 1416,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -1076,7 +1077,7 @@
     "timeDay": 438,
     "timeWeek": 369,
     "timeMonth": 404,
-    "timeYear": 498,
+    "timeYear": 499,
     "dailyMinutesDown": {
       "2026-02-06": 31
     }
@@ -1096,7 +1097,7 @@
     "timeDay": 1408,
     "timeWeek": 1120,
     "timeMonth": 1325,
-    "timeYear": 1450,
+    "timeYear": 1454,
     "dailyMinutesDown": {
       "2026-02-13": 34,
       "2026-05-15": 363,
@@ -1216,7 +1217,7 @@
     "timeDay": 2044,
     "timeWeek": 1753,
     "timeMonth": 1654,
-    "timeYear": 1718,
+    "timeYear": 1720,
     "dailyMinutesDown": {
       "2026-03-13": 16
     }
@@ -1296,7 +1297,7 @@
     "timeDay": 2371,
     "timeWeek": 2422,
     "timeMonth": 2562,
-    "timeYear": 2701,
+    "timeYear": 2700,
     "dailyMinutesDown": {
       "2026-07-30": 350,
       "2026-07-31": 142,
@@ -1320,7 +1321,7 @@
     "timeDay": 498,
     "timeWeek": 552,
     "timeMonth": 535,
-    "timeYear": 539,
+    "timeYear": 538,
     "dailyMinutesDown": {
       "2025-12-30": 92,
       "2026-01-13": 18,
