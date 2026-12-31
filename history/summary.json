@@ -76,7 +76,7 @@
     "time": 373,
     "timeDay": 122,
     "timeWeek": 316,
-    "timeMonth": 416,
+    "timeMonth": 421,
     "timeYear": 409,
     "dailyMinutesDown": {
       "2026-01-07": 40,
@@ -125,7 +125,7 @@
     "time": 324,
     "timeDay": 242,
     "timeWeek": 253,
-    "timeMonth": 266,
+    "timeMonth": 269,
     "timeYear": 301,
     "dailyMinutesDown": {}
   },
@@ -143,7 +143,7 @@
     "time": 285,
     "timeDay": 89,
     "timeWeek": 178,
-    "timeMonth": 189,
+    "timeMonth": 188,
     "timeYear": 276,
     "dailyMinutesDown": {
       "2026-01-06": 23
@@ -155,7 +155,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/rocketlabcorp.com.ico",
     "slug": "rocket-lab",
     "status": "up",
-    "uptime": "68.25%",
+    "uptime": "68.26%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -163,7 +163,7 @@
     "time": 148,
     "timeDay": 45,
     "timeWeek": 96,
-    "timeMonth": 99,
+    "timeMonth": 100,
     "timeYear": 146,
     "dailyMinutesDown": {
       "2026-06-24": 595,
@@ -308,11 +308,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.57%",
+    "uptimeYear": "97.58%",
     "time": 147,
     "timeDay": 32,
     "timeWeek": 131,
-    "timeMonth": 114,
+    "timeMonth": 112,
     "timeYear": 145,
     "dailyMinutesDown": {
       "2026-01-08": 1426,
@@ -340,7 +340,7 @@
     "time": 455,
     "timeDay": 66,
     "timeWeek": 387,
-    "timeMonth": 765,
+    "timeMonth": 769,
     "timeYear": 453,
     "dailyMinutesDown": {}
   },
@@ -358,7 +358,7 @@
     "time": 281,
     "timeDay": 25,
     "timeWeek": 104,
-    "timeMonth": 119,
+    "timeMonth": 116,
     "timeYear": 232,
     "dailyMinutesDown": {
       "2026-01-19": 47,
@@ -393,7 +393,7 @@
     "time": 707,
     "timeDay": 95,
     "timeWeek": 451,
-    "timeMonth": 427,
+    "timeMonth": 414,
     "timeYear": 672,
     "dailyMinutesDown": {
       "2026-01-01": 25,
@@ -439,7 +439,7 @@
     "time": 179,
     "timeDay": 34,
     "timeWeek": 149,
-    "timeMonth": 167,
+    "timeMonth": 163,
     "timeYear": 168,
     "dailyMinutesDown": {
       "2026-03-06": 26
@@ -459,7 +459,7 @@
     "time": 687,
     "timeDay": 1624,
     "timeWeek": 1724,
-    "timeMonth": 1490,
+    "timeMonth": 1518,
     "timeYear": 689,
     "dailyMinutesDown": {
       "2026-06-18": 67,
@@ -539,7 +539,7 @@
     "time": 916,
     "timeDay": 648,
     "timeWeek": 844,
-    "timeMonth": 927,
+    "timeMonth": 931,
     "timeYear": 881,
     "dailyMinutesDown": {
       "2026-01-12": 18,
@@ -592,17 +592,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/celestrak.org.ico",
     "slug": "celes-trak",
     "status": "up",
-    "uptime": "97.95%",
-    "uptimeDay": "99.79%",
-    "uptimeWeek": "99.97%",
+    "uptime": "97.94%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "98.52%",
-    "uptimeYear": "97.73%",
+    "uptimeYear": "97.72%",
     "time": 817,
     "timeDay": 392,
     "timeWeek": 712,
-    "timeMonth": 2352,
+    "timeMonth": 2410,
     "timeYear": 819,
     "dailyMinutesDown": {
+      "2026-04-25": 54,
       "2026-04-26": 19,
       "2026-04-29": 62,
       "2026-05-01": 92,
@@ -692,8 +693,7 @@
       "2026-11-29": 201,
       "2026-11-28": 1,
       "2026-12-05": 530,
-      "2026-12-24": 117,
-      "2026-12-31": 3
+      "2026-12-24": 117
     }
   },
   {
@@ -710,7 +710,7 @@
     "time": 496,
     "timeDay": 399,
     "timeWeek": 631,
-    "timeMonth": 670,
+    "timeMonth": 679,
     "timeYear": 518,
     "dailyMinutesDown": {
       "2026-03-03": 153,
@@ -732,7 +732,7 @@
     "time": 257,
     "timeDay": 117,
     "timeWeek": 288,
-    "timeMonth": 282,
+    "timeMonth": 287,
     "timeYear": 262,
     "dailyMinutesDown": {
       "2026-02-03": 58,
@@ -769,11 +769,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.nasaspaceflight.com.ico",
     "slug": "nasa-spaceflight",
     "status": "down",
-    "uptime": "97.68%",
-    "uptimeDay": "99.92%",
+    "uptime": "97.67%",
+    "uptimeDay": "95.45%",
     "uptimeWeek": "91.93%",
-    "uptimeMonth": "77.75%",
-    "uptimeYear": "97.43%",
+    "uptimeMonth": "77.61%",
+    "uptimeYear": "97.42%",
     "time": 134,
     "timeDay": 22,
     "timeWeek": 90,
@@ -810,7 +810,7 @@
       "2026-12-26": 237,
       "2026-12-28": 127,
       "2026-12-29": 231,
-      "2026-12-31": 1
+      "2026-12-31": 65
     }
   },
   {
@@ -827,7 +827,7 @@
     "time": 281,
     "timeDay": 32,
     "timeWeek": 120,
-    "timeMonth": 188,
+    "timeMonth": 193,
     "timeYear": 258,
     "dailyMinutesDown": {
       "2026-01-19": 22,
@@ -877,7 +877,7 @@
     "time": 216,
     "timeDay": 472,
     "timeWeek": 199,
-    "timeMonth": 140,
+    "timeMonth": 141,
     "timeYear": 216,
     "dailyMinutesDown": {}
   },
@@ -895,7 +895,7 @@
     "time": 1536,
     "timeDay": 1958,
     "timeWeek": 1651,
-    "timeMonth": 856,
+    "timeMonth": 815,
     "timeYear": 1489,
     "dailyMinutesDown": {}
   },
@@ -905,15 +905,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/sorae.info.ico",
     "slug": "sorae",
     "status": "down",
-    "uptime": "67.11%",
+    "uptime": "67.10%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "8.55%",
-    "uptimeYear": "63.60%",
+    "uptimeYear": "63.58%",
     "time": 198,
     "timeDay": 27,
     "timeWeek": 40,
-    "timeMonth": 61,
+    "timeMonth": 62,
     "timeYear": 167,
     "dailyMinutesDown": {
       "2026-01-22": 74,
@@ -1038,7 +1038,7 @@
       "2026-12-06": 1225,
       "2026-12-10": 1430,
       "2026-12-09": 1005,
-      "2026-12-31": 199,
+      "2026-12-31": 264,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1075,7 +1075,7 @@
     "time": 490,
     "timeDay": 388,
     "timeWeek": 420,
-    "timeMonth": 405,
+    "timeMonth": 403,
     "timeYear": 495,
     "dailyMinutesDown": {
       "2026-02-06": 31
@@ -1095,7 +1095,7 @@
     "time": 1314,
     "timeDay": 1037,
     "timeWeek": 1076,
-    "timeMonth": 1234,
+    "timeMonth": 1233,
     "timeYear": 1461,
     "dailyMinutesDown": {
       "2026-02-13": 34,
@@ -1117,7 +1117,7 @@
     "time": 731,
     "timeDay": 723,
     "timeWeek": 640,
-    "timeMonth": 704,
+    "timeMonth": 705,
     "timeYear": 710,
     "dailyMinutesDown": {
       "2026-03-17": 50,
@@ -1151,7 +1151,7 @@
     "time": 581,
     "timeDay": 135,
     "timeWeek": 1021,
-    "timeMonth": 1394,
+    "timeMonth": 1429,
     "timeYear": 612,
     "dailyMinutesDown": {
       "2026-02-16": 24,
@@ -1173,7 +1173,7 @@
     "time": 368,
     "timeDay": 43,
     "timeWeek": 95,
-    "timeMonth": 109,
+    "timeMonth": 110,
     "timeYear": 393,
     "dailyMinutesDown": {
       "2026-01-16": 31,
@@ -1194,7 +1194,7 @@
     "time": 345,
     "timeDay": 55,
     "timeWeek": 152,
-    "timeMonth": 187,
+    "timeMonth": 184,
     "timeYear": 316,
     "dailyMinutesDown": {
       "2026-03-29": 732
@@ -1214,7 +1214,7 @@
     "time": 1701,
     "timeDay": 1890,
     "timeWeek": 1814,
-    "timeMonth": 1618,
+    "timeMonth": 1594,
     "timeYear": 1722,
     "dailyMinutesDown": {
       "2026-03-13": 16
@@ -1234,7 +1234,7 @@
     "time": 1299,
     "timeDay": 1214,
     "timeWeek": 1209,
-    "timeMonth": 1194,
+    "timeMonth": 1183,
     "timeYear": 1297,
     "dailyMinutesDown": {
       "2026-01-04": 15,
@@ -1294,7 +1294,7 @@
     "time": 2716,
     "timeDay": 2417,
     "timeWeek": 2404,
-    "timeMonth": 2474,
+    "timeMonth": 2423,
     "timeYear": 2690,
     "dailyMinutesDown": {
       "2026-07-30": 350,
@@ -1318,7 +1318,7 @@
     "time": 535,
     "timeDay": 325,
     "timeWeek": 485,
-    "timeMonth": 536,
+    "timeMonth": 539,
     "timeYear": 539,
     "dailyMinutesDown": {
       "2026-01-13": 18,
@@ -1358,7 +1358,7 @@
     "time": 175,
     "timeDay": 420,
     "timeWeek": 297,
-    "timeMonth": 292,
+    "timeMonth": 295,
     "timeYear": 176,
     "dailyMinutesDown": {
       "2026-05-14": 52,
@@ -1390,7 +1390,7 @@
     "time": 277,
     "timeDay": 151,
     "timeWeek": 205,
-    "timeMonth": 210,
+    "timeMonth": 208,
     "timeYear": 271,
     "dailyMinutesDown": {
       "2026-03-17": 32,
