@@ -1,7 +1,7 @@
 url: https://www.nasaspaceflight.com/
-status: down
-code: 403
-responseTime: 35
-lastUpdated: 2027-01-01T19:51:42.847Z
+status: up
+code: 200
+responseTime: 177
+lastUpdated: 2027-01-02T00:56:44.150Z
 startTime: 2025-11-22T03:34:03.454Z
 generator: Upptime <https://github.com/upptime/upptime>
